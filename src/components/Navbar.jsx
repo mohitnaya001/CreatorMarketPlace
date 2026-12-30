@@ -3,6 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import { useApp } from "../context/AppContext.jsx";
 
 const links = [
+  ['Home', '/'],
   ["Explore Creators", "/explore/creators"],
   ["Professionals", "/explore/professionals"],
   ["Services", "/services"],

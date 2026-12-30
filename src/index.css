@@ -12,3 +12,8 @@ h1,h2,h3,h4{@apply font-display}
 .no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
 @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}} .fade-up{animation:fadeUp .55s ease both}
 .skeleton{@apply animate-pulse rounded-3xl bg-brand-100}
+
+
+@keyframes pageIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.page-in{animation:pageIn .45s cubic-bezier(.22,.61,.36,1) both}
+@media (prefers-reduced-motion:reduce){.page-in{animation:none}}

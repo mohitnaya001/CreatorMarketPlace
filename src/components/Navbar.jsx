@@ -8,7 +8,7 @@ const links = [
   ["Professionals", "/explore/professionals"],
   ["Services", "/services"],
   ["Campaigns", "/campaigns"],
-  ["How It Works", "/how-it-works"],
+  ["Dashboard", "/dashboard"],
 ];
 
 const roles = [

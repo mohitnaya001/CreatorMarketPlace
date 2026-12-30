@@ -13,7 +13,30 @@ h1,h2,h3,h4{@apply font-display}
 @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}} .fade-up{animation:fadeUp .55s ease both}
 .skeleton{@apply animate-pulse rounded-3xl bg-brand-100}
 
-
 @keyframes pageIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .page-in{animation:pageIn .45s cubic-bezier(.22,.61,.36,1) both}
 @media (prefers-reduced-motion:reduce){.page-in{animation:none}}
+
+/* ---------- Dark mode (system setting only, no button) ---------- */
+html.dark body{background:#0F1117;color:#F5F5F7}
+html.dark .glass{background:rgba(15,17,23,.85);border-color:#2A2E3D}
+html.dark .card,html.dark .input{background:#1A1D27;border-color:#2A2E3D;color:#F5F5F7}
+html.dark .input::placeholder{color:#8B90A3}
+html.dark .bg-white{background-color:#1A1D27!important}
+html.dark .bg-brand-50{background-color:#211C28!important}
+html.dark .bg-brand-100{background-color:#33202E!important}
+html.dark .bg-brand-200{background-color:#33202E!important}
+html.dark .text-gray-400,html.dark .text-gray-500{color:#A7ABC0!important}
+html.dark .text-gray-600{color:#C6C9D8!important}
+html.dark .text-ink{color:#F5F5F7!important}
+html.dark .border-line,html.dark .divide-line>*+*{border-color:#2A2E3D!important}
+html.dark .chip{background:#33202E;color:#FFB7D5}
+html.dark select{background:#1A1D27;color:#F5F5F7}
+html.dark .skeleton{background:#232633}
+html.dark footer{background:#0F1117}
+html.dark .from-brand-100{--tw-gradient-from:#1D1626 var(--tw-gradient-from-position);--tw-gradient-to:rgb(29 22 38/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+html.dark .via-brand-50{--tw-gradient-to:rgb(20 17 28/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#14111C var(--tw-gradient-via-position),var(--tw-gradient-to)}
+html.dark .to-white{--tw-gradient-to:#0F1117 var(--tw-gradient-to-position)}
+html.dark .from-brand-200{--tw-gradient-from:#33202E var(--tw-gradient-from-position);--tw-gradient-to:rgb(51 32 46/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+html.dark .to-brand-100{--tw-gradient-to:#211C28 var(--tw-gradient-to-position)}
+body,.card,.glass,.input{transition:background-color .35s ease,color .35s ease,border-color .35s ease}
